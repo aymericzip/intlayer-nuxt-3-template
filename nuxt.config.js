@@ -7,6 +7,7 @@ export default defineNuxtConfig({
   modules: ["@nuxtjs/i18n", "nuxt-intlayer"],
   i18n: {
     lazy: true,
+    defaultLocale: "en",
     restructureDir: "",
     langDir: "locales",
     locales: [
