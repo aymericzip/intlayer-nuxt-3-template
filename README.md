@@ -1,75 +1,38 @@
-# Nuxt Minimal Starter
+# Nuxt 3 + Intlayer template
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+A Nuxt 3 app in English, French and Spanish, with one URL per language and a language switcher.
 
-## Setup
+[Live demo](https://nuxt-3.intlayer.org) · [Setup guide](https://intlayer.org/doc/environment/nuxt-and-vue) · [Intlayer on GitHub](https://github.com/aymericzip/intlayer)
 
-Make sure to install dependencies:
+## Get started
 
-```bash
-# npm
+```sh
+git clone https://github.com/aymericzip/intlayer-nuxt-3-template.git my-app
+cd my-app
 npm install
-
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
-```bash
-# npm
 npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
 ```
 
-## Production
+Open <http://localhost:3000>.
 
-Build the application for production:
+## Make it yours
 
-```bash
-# npm
-npm run build
+| To                       | Do this                                                                                  |
+| ------------------------ | ---------------------------------------------------------------------------------------- |
+| Change a text            | Edit [`pages/index.content.ts`](./pages/index.content.ts), or any other `*.content` file |
+| Add or remove a language | Edit `locales` in [`intlayer.config.ts`](./intlayer.config.ts)                           |
+| Translate missing texts  | `npx intlayer fill` ([AI provider setup](https://intlayer.org/doc/concept/cli/fill))     |
 
-# pnpm
-pnpm build
+## Why Intlayer
 
-# yarn
-yarn build
+- Each component keeps its texts in a file beside it, and TypeScript flags a missing or misspelled key.
+- Missing translations are filled by the AI provider you choose, with your own key.
 
-# bun
-bun run build
-```
+[Read more about Intlayer](https://intlayer.org/doc/why)
 
-Locally preview production build:
+## Going further
 
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+- [Step-by-step guide](https://intlayer.org/doc/environment/nuxt-and-vue)
+- [Everything a content file can do](https://intlayer.org/doc/concept/content)
+- [Configuration options](https://intlayer.org/doc/concept/configuration)
+- [Discord](https://discord.gg/7uxamYVeCk) for questions, [GitHub issues](https://github.com/aymericzip/intlayer/issues) for bugs
