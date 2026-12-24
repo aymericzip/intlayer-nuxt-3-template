@@ -12,13 +12,13 @@
   },
   "dependencies": {
     "@nuxtjs/i18n": "^10.2.1",
-    "intlayer": "^10.0.0-canary.0",
+    "intlayer": "canary",
     "nuxt": "^3.20.1",
     "vue": "^3.5.25",
-    "vue-intlayer": "^10.0.0-canary.0"
+    "vue-intlayer": "canary"
   },
   "devDependencies": {
-    "intlayer-editor": "^10.0.0-canary.0",
-    "nuxt-intlayer": "^10.0.0-canary.0"
+    "intlayer-editor": "canary",
+    "nuxt-intlayer": "canary"
   }
 }
