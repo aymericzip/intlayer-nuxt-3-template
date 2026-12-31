@@ -5,8 +5,10 @@ export default defineNuxtConfig({
   compatibilityDate: "2024-11-01",
   devtools: { enabled: true },
   modules: ["nuxt-intlayer"],
-  // Pages of the other locales, which `nuxt generate` finds no link to
+  // Pages of every locale: `nuxt generate` renders only the routes listed here
   nitro: {
-    prerender: { routes: ["/fr", "/es", "/fr/home", "/es/home"] },
+    prerender: {
+      routes: ["/", "/home", "/fr", "/es", "/fr/home", "/es/home"],
+    },
   },
 });
